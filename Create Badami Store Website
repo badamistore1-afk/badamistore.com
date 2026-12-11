@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BADAMI STORE - Gas stoves, LPG fiber cylinders, kitchen hobs, sinks, geysers and kitchen appliances in Pakistan.">
+<title>BADAMI STORE | Kitchen Appliances & Gas Solutions</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#faf8f4;color:#29251f}
+header{background:#fff;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;border-bottom:1px solid #eee}
+.logo{font-size:26px;font-weight:900;color:#60452f;letter-spacing:1px}
+.logo span{display:block;font-size:10px;letter-spacing:4px;color:#a58a6a;text-align:center}
+nav a{color:#493b2d;text-decoration:none;margin:0 10px;font-size:14px;font-weight:bold}
+.hero{padding:85px 8%;background:linear-gradient(110deg,#30271f,#76583c);color:white;min-height:390px;display:flex;align-items:center}
+.hero-content{max-width:650px}
+.hero h1{font-size:48px;margin-bottom:18px;line-height:1.15}
+.hero p{font-size:17px;line-height:1.8;color:#eee2d2}
+.btn{display:inline-block;background:#d9bd91;color:#30271f;padding:14px 25px;text-decoration:none;border-radius:5px;font-weight:bold;margin-top:24px}
+.btn:hover{background:#f0d8b5}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;color:#60452f;margin-bottom:10px}
+.heading p{color:#777}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.category{background:white;padding:30px 15px;text-align:center;border-radius:10px;border:1px solid #eee;transition:.2s}
+.category:hover{transform:translateY(-5px)}
+.category .emoji{font-size:42px;margin-bottom:14px}
+.category h3{color:#60452f;font-size:17px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.product{background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;text-align:center;padding-bottom:22px}
+.product-visual{height:175px;background:#eee7dc;display:flex;align-items:center;justify-content:center;font-size:65px}
+.product h3{margin:20px 10px 8px;color:#60452f}
+.product p{font-size:14px;color:#777;padding:0 15px;line-height:1.5}
+.product .btn{margin-top:15px;padding:11px 20px}
+.features{background:#eee6d9;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;text-align:center}
+.feature{padding:15px}
+.feature h3{color:#60452f;margin:12px}
+.feature p{color:#6d655b;line-height:1.6;font-size:14px}
+.about{max-width:850px;margin:auto;text-align:center;line-height:1.9;color:#655d54}
+.contact{background:#30271f;color:white;text-align:center}
+.contact h2{font-size:32px;margin-bottom:20px}
+.contact p{line-height:2;color:#eee2d2}
+.contact a{color:#e4c79d;text-decoration:none}
+footer{background:#211b16;color:#ddd;text-align:center;padding:25px;font-size:13px;line-height:2}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#20bd63;color:white;padding:15px 19px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #999;z-index:10}
+@media(max-width:650px){
+header{justify-content:center;text-align:center}
+nav{line-height:2}
+.hero{padding:60px 7%;min-height:350px}
+.hero h1{font-size:36px}
+section{padding:48px 6%}
+.heading h2{font-size:27px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">BADAMI STORE<span>QUALITY • TRUST • SERVICE</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Your Kitchen, Our Quality!</h1>
+<p>Discover quality gas stoves, kitchen hobs, LPG fiber cylinders, regulators, sinks, kitchen hoods and geysers at BADAMI STORE.</p>
+<a class="btn" href="#products">EXPLORE PRODUCTS</a>
+</div>
+</div>
+
+<section id="categories">
+<div class="heading">
+<h2>Our Categories</h2>
+<p>Explore our kitchen and gas appliance collection</p>
+</div>
+
+<div class="categories">
+<div class="category"><div class="emoji">🔥</div><h3>Gas Stoves</h3></div>
+<div class="category"><div class="emoji">🍳</div><h3>Kitchen Hobs</h3></div>
+<div class="category"><div class="emoji">🛢️</div><h3>Fiber Cylinders</h3></div>
+<div class="category"><div class="emoji">⚙️</div><h3>Gas Regulators</h3></div>
+<div class="category"><div class="emoji">🚿</div><h3>Kitchen Sinks</h3></div>
+<div class="category"><div class="emoji">💨</div><h3>Kitchen Hoods</h3></div>
+<div class="category"><div class="emoji">♨️</div><h3>Geysers</h3></div>
+<div class="category"><div class="emoji">🏠</div><h3>Kitchen Accessories</h3></div>
+</div>
+</section>
+
+<section id="products" style="background:#f0ebe3">
+<div class="heading">
+<h2>Explore Our Products</h2>
+<p>Quality products for your home and kitchen</p>
+</div>
+
+<div class="products">
+
+<div class="product">
+<div class="product-visual">🔥</div>
+<h3>Gas Stoves</h3>
+<p>Single and double auto ignition stoves with different designs.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Gas%20Stoves">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">🍳</div>
+<h3>Kitchen Hobs</h3>
+<p>Modern LPG and natural gas kitchen hobs in different models.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Kitchen%20Hobs">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">🛢️</div>
+<h3>Fiber Cylinders</h3>
+<p>Quality fiber cylinders and complete cylinder packages.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Fiber%20Cylinders">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">⚙️</div>
+<h3>Gas Regulators</h3>
+<p>Meter regulators, Malaysian regulators and other varieties.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Gas%20Regulators">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">🚿</div>
+<h3>Kitchen Sinks</h3>
+<p>Handmade, honeycomb and modern kitchen sink collections.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Kitchen%20Sinks">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">💨</div>
+<h3>Kitchen Hoods</h3>
+<p>Modern kitchen chimneys and stylish hood designs.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Kitchen%20Hoods">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">♨️</div>
+<h3>Geysers</h3>
+<p>Gas and electric geysers for your home.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Geysers">INQUIRE NOW</a>
+</div>
+
+<div class="product">
+<div class="product-visual">🏠</div>
+<h3>Complete Packages</h3>
+<p>Explore complete cylinder and kitchen appliance packages.</p>
+<a class="btn" href="https://wa.me/923353121705?text=I%20want%20to%20know%20about%20Complete%20Packages">INQUIRE NOW</a>
+</div>
+
+</div>
+</section>
+
+<section class="features">
+<div class="feature"><div style="font-size:35px">⭐</div><h3>Quality Products</h3><p>Explore a variety of kitchen and gas appliances.</p></div>
+<div class="feature"><div style="font-size:35px">📦</div><h3>Parcel Service</h3><p>Product packing and delivery arrangements across Pakistan.</p></div>
+<div class="feature"><div style="font-size:35px">💬</div><h3>Customer Support</h3><p>Contact us for product details and order information.</p></div>
+<div class="feature"><div style="font-size:35px">🤝</div><h3>Customer Trust</h3><p>Committed to quality and customer satisfaction.</p></div>
+</section>
+
+<section id="about">
+<div class="heading"><h2>About BADAMI STORE</h2></div>
+<div class="about">
+<p>Welcome to BADAMI STORE! We are a supplier of gas stoves, kitchen hobs, LPG fiber cylinders, gas regulators, kitchen sinks, kitchen hoods, geysers and kitchen appliances in Pakistan.</p>
+<p>Our goal is to provide quality products, modern designs and helpful customer service. Contact our team for product information, orders and guidance.</p>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact BADAMI STORE</h2>
+<p>📍 Pak Colony, Marble Market, Karachi, Pakistan</p>
+<p>WhatsApp 1: <a href="https://wa.me/923353121705">0335 3121705</a></p>
+<p>WhatsApp 2: <a href="https://wa.me/923282088979">0328 2088979</a></p>
+<p>Email: <a href="mailto:badamistore1@gmail.com">badamistore1@gmail.com</a></p>
+<a class="btn" href="https://wa.me/923353121705?text=Assalamualaikum%20BADAMI%20STORE">CHAT WITH US</a>
+</section>
+
+<footer>
+<p>© 2026 BADAMI STORE. All Rights Reserved.</p>
+<p>Quality • Trust • Service</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923353121705?text=Assalamualaikum%20BADAMI%20STORE">WhatsApp Us</a>
+
+</body>
+</html>
